@@ -1,0 +1,191 @@
+{
+  "dataset_name": "AHRQ Medical Expenditure Panel Survey (MEPS) Household Component",
+  "puf_code": "HC-251",
+  "survey_year": 2023,
+  "download_url": "https://meps.ahrq.gov/mepsweb/data_files/pufs/h251/h251dta.zip",
+  "detail_url": "https://meps.ahrq.gov/mepsweb/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-251",
+  "access_date": "2026-12-08",
+  "raw_file": "h251.dta",
+  "raw_total_rows": 18919,
+  "raw_total_cols": 1374,
+  "bmi_columns_present_in_h251": [],
+  "pediatric_excluded_lt18": 3796,
+  "adults_18_plus": 15123,
+  "zero_weight_partial_year_excluded": 355,
+  "zero_weight_excluded_stats": {
+    "count": 355,
+    "median_totexp23": 90.0,
+    "mean_totexp23": 4274.73,
+    "zero_pct": 45.35
+  },
+  "final_cohort_rows": 14768,
+  "final_feature_count": 45,
+  "unique_person_ids": 14768,
+  "exact_feature_duplicates": 1,
+  "exact_feature_target_duplicates": 1,
+  "target_column": "TOTEXP23",
+  "target_summary": {
+    "zero_expenditure_count": 1892,
+    "zero_expenditure_pct": 12.81,
+    "min": 0.0,
+    "q25": 441.75,
+    "median": 2547.0,
+    "mean": 9763.73,
+    "std": 23380.32,
+    "q75": 8879.75,
+    "q90": 24562.9,
+    "q95": 42440.04999999997,
+    "q99": 106585.56999999999,
+    "max": 574675.0,
+    "skewness": 7.555,
+    "kurtosis": 98.101
+  },
+  "survey_weighted_target_summary": {
+    "weighted_mean": 8578.53,
+    "weighted_median": 2066.77,
+    "weighted_zero_pct": 14.36
+  },
+  "outlier_and_income_audit": {
+    "negative_faminc_count": 1,
+    "min_faminc23": -230.0,
+    "high_cost_ge_100k_count": 168,
+    "high_cost_ge_100k_pct": 1.14,
+    "high_cost_ge_100k_spend_share_pct": 19.37
+  },
+  "payer_shares_of_total_expenditure": {
+    "private_insurance_share": 36.22,
+    "medicare_share": 35.21,
+    "medicaid_share": 10.59,
+    "out_of_pocket_share": 11.88
+  },
+  "missing_values_after_reserve_decoding": {
+    "RTHLTH31": {
+      "missing_count": 37,
+      "missing_pct": 0.251
+    },
+    "MNHLTH31": {
+      "missing_count": 48,
+      "missing_pct": 0.325
+    },
+    "MARRY23X": {
+      "missing_count": 1,
+      "missing_pct": 0.007
+    },
+    "HIDEG": {
+      "missing_count": 134,
+      "missing_pct": 0.907
+    },
+    "EMPST31": {
+      "missing_count": 279,
+      "missing_pct": 1.889
+    },
+    "OFTSMK53": {
+      "missing_count": 190,
+      "missing_pct": 1.287
+    },
+    "PHYEXE53": {
+      "missing_count": 252,
+      "missing_pct": 1.706
+    },
+    "WLKLIM31": {
+      "missing_count": 32,
+      "missing_pct": 0.217
+    },
+    "ADLHLP31": {
+      "missing_count": 32,
+      "missing_pct": 0.217
+    },
+    "IADLHP31": {
+      "missing_count": 49,
+      "missing_pct": 0.332
+    },
+    "ACTLIM31": {
+      "missing_count": 39,
+      "missing_pct": 0.264
+    },
+    "COGLIM31": {
+      "missing_count": 180,
+      "missing_pct": 1.219
+    },
+    "ANYLMI23": {
+      "missing_count": 62,
+      "missing_pct": 0.42
+    },
+    "DFHEAR42": {
+      "missing_count": 12,
+      "missing_pct": 0.081
+    },
+    "DFSEE42": {
+      "missing_count": 10,
+      "missing_pct": 0.068
+    },
+    "DFCOG42": {
+      "missing_count": 20,
+      "missing_pct": 0.135
+    },
+    "DFWLKC42": {
+      "missing_count": 14,
+      "missing_pct": 0.095
+    },
+    "DFDRSB42": {
+      "missing_count": 18,
+      "missing_pct": 0.122
+    },
+    "DFERND42": {
+      "missing_count": 16,
+      "missing_pct": 0.108
+    },
+    "HIBPDX": {
+      "missing_count": 97,
+      "missing_pct": 0.657
+    },
+    "CHOLDX": {
+      "missing_count": 104,
+      "missing_pct": 0.704
+    },
+    "DIABDX_M18": {
+      "missing_count": 12,
+      "missing_pct": 0.081
+    },
+    "CHDDX": {
+      "missing_count": 90,
+      "missing_pct": 0.609
+    },
+    "ANGIDX": {
+      "missing_count": 90,
+      "missing_pct": 0.609
+    },
+    "MIDX": {
+      "missing_count": 85,
+      "missing_pct": 0.576
+    },
+    "OHRTDX": {
+      "missing_count": 86,
+      "missing_pct": 0.582
+    },
+    "STRKDX": {
+      "missing_count": 87,
+      "missing_pct": 0.589
+    },
+    "EMPHDX": {
+      "missing_count": 86,
+      "missing_pct": 0.582
+    },
+    "CHBRON31": {
+      "missing_count": 243,
+      "missing_pct": 1.645
+    },
+    "CANCERDX": {
+      "missing_count": 90,
+      "missing_pct": 0.609
+    },
+    "ARTHDX": {
+      "missing_count": 90,
+      "missing_pct": 0.609
+    },
+    "ASTHDX": {
+      "missing_count": 13,
+      "missing_pct": 0.088
+    }
+  }
+}

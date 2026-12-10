@@ -1,0 +1,46 @@
+Variable,Display Name,Domain,Type,Stata Label,Missing Count,Missing (%),Min,Median / Mode,Max
+AGE23X,Age (years),Demographics & Household,Continuous (Numeric),AGE AS OF 12/31/23 (EDITED/IMPUTED),0,0.0,18.0,53.0,85.0
+FAMSZEYR,Family Size,Demographics & Household,Continuous (Numeric),SIZE OF RESPONDING ANNUALIZED FAMILY,0,0.0,1.0,2.0,14.0
+FAMINC23,Family Income (USD),Socioeconomic & Employment,Continuous (Numeric),FAMILY S TOTAL INCOME,0,0.0,-230.0,71661.0,747346.0
+POVLEV23,Income (% of Poverty Line),Socioeconomic & Employment,Continuous (Numeric),FAMILY INC AS % OF POVERTY LINE - CONTINUOUS,0,0.0,-1.57,334.06,4009.82
+RTHLTH31,Perceived Physical Health (1-5),Lifestyle & Baseline Health,Ordinal (1-5 Scale),PERCEIVED HEALTH STATUS - RD 3/1,37,0.251,1.0,2.0,5.0
+MNHLTH31,Perceived Mental Health (1-5),Lifestyle & Baseline Health,Ordinal (1-5 Scale),PERCEIVED MENTAL HEALTH STATUS - RD 3/1,48,0.325,1.0,3.0,5.0
+SEX,Sex,Demographics & Household,Nominal Categorical,SEX,0,0.0,1.0,2.0,2.0
+RACETHX,Race / Ethnicity,Demographics & Household,Nominal Categorical,RACE/ETHNICITY (EDITED/IMPUTED),0,0.0,1.0,2.0,5.0
+REGION23,US Census Region,Demographics & Household,Nominal Categorical,CENSUS REGION AS OF 12/31/23,0,0.0,1.0,3.0,4.0
+MARRY23X,Marital Status,Demographics & Household,Nominal Categorical,MARITAL STATUS-12/31/23 (EDITED/IMPUTED),1,0.007,1.0,1.0,5.0
+HIDEG,Highest Education,Demographics & Household,Nominal Categorical,HIGHEST DEGREE WHEN FIRST ENTERED MEPS,134,0.907,1.0,3.0,7.0
+POVCAT23,Poverty Tier,Socioeconomic & Employment,Nominal Categorical,FAMILY INC AS % OF POVERTY LINE - CATEGORICAL,0,0.0,1.0,5.0,5.0
+EMPST31,Employment Status (R3/1),Socioeconomic & Employment,Nominal Categorical,EMPLOYMENT STATUS RD 3/1,279,1.889,1.0,1.0,4.0
+INSCOV23,Insurance Coverage Regime,Insurance Coverage,Nominal Categorical,HEALTH INSURANCE COVERAGE INDICATOR 2023,0,0.0,1.0,1.0,3.0
+OFTSMK53,Smoking Frequency,Lifestyle & Baseline Health,Nominal Categorical,HOW OFTN SMOKE CIGARETTES (>17) - RD 5/3,190,1.287,1.0,3.0,3.0
+PRVEV23,Any Private Insurance,Insurance Coverage,Binary Indicator (0/1),EVER HAVE PRIVATE INSURANCE DURING 2023,0,0.0,0.0,1.0,1.0
+MCREV23,Any Medicare Coverage,Insurance Coverage,Binary Indicator (0/1),EVER HAVE MEDICARE DURING 2023 (ED),0,0.0,0.0,0.0,1.0
+MCDEV23,Any Medicaid Coverage,Insurance Coverage,Binary Indicator (0/1),EVER HAVE MCAID/SCHIP DURING 2023 (ED),0,0.0,0.0,0.0,1.0
+UNINS23,Uninsured All Year,Insurance Coverage,Binary Indicator (0/1),UNINSURED ALL OF 2023,0,0.0,0.0,0.0,1.0
+PHYEXE53,Regular Exercise (5x/wk),Lifestyle & Baseline Health,Binary Indicator (0/1),MOD/VIG PHYS EXEC 5X WK (>17) - RD 5/3,252,1.706,0.0,1.0,1.0
+WLKLIM31,Physical Functioning Limitation,Functional & Sensory Limitations,Binary Indicator (0/1),LIMITATION IN PHYSICAL FUNCTIONING - RD 3/1,32,0.217,0.0,0.0,1.0
+ADLHLP31,ADL Assistance Needed,Functional & Sensory Limitations,Binary Indicator (0/1),ADL SCREENER - RD 3/1,32,0.217,0.0,0.0,1.0
+IADLHP31,IADL Assistance Needed,Functional & Sensory Limitations,Binary Indicator (0/1),IADL SCREENER - RD 3/1,49,0.332,0.0,0.0,1.0
+ACTLIM31,Work/Housework Limitation,Functional & Sensory Limitations,Binary Indicator (0/1),ANY LIMITATION WORK/HOUSEWRK/SCHL - RD 3/1,39,0.264,0.0,0.0,1.0
+COGLIM31,Cognitive Limitation,Functional & Sensory Limitations,Binary Indicator (0/1),COGNITIVE LIMITATIONS - RD 3/1,180,1.219,0.0,0.0,1.0
+ANYLMI23,Any Functional Limitation,Functional & Sensory Limitations,Binary Indicator (0/1),"ANY LIMITATION IN P27R3,4/P28R1,2",62,0.42,0.0,0.0,1.0
+DFHEAR42,Serious Hearing Difficulty,Functional & Sensory Limitations,Binary Indicator (0/1),SERIOUS DIFFICULTY HEARING-RD 4/2,12,0.081,0.0,0.0,1.0
+DFSEE42,Serious Vision Difficulty,Functional & Sensory Limitations,Binary Indicator (0/1),SERIOUS DIFFICULTY SEE W/GLASSES-RD 4/2,10,0.068,0.0,0.0,1.0
+DFCOG42,Serious Cognitive Difficulty,Functional & Sensory Limitations,Binary Indicator (0/1),SERIOUS COGNITIVE DIFFICULTIES-RD 4/2,20,0.135,0.0,0.0,1.0
+DFWLKC42,Difficulty Walking/Stairs,Functional & Sensory Limitations,Binary Indicator (0/1),SERIOUS DIFFICULTY WLK/CLIMB STAIRS-RD 4/2,14,0.095,0.0,0.0,1.0
+DFDRSB42,Difficulty Dressing/Bathing,Functional & Sensory Limitations,Binary Indicator (0/1),DIFFICULTY DRESSING/BATHING-RD 4/2,18,0.122,0.0,0.0,1.0
+DFERND42,Difficulty Doing Errands,Functional & Sensory Limitations,Binary Indicator (0/1),DIFFICULTY DOING ERRANDS ALONE-RD 4/2,16,0.108,0.0,0.0,1.0
+HIBPDX,Hypertension (High BP),Diagnosed Chronic Conditions,Binary Indicator (0/1),HIGH BLOOD PRESSURE DIAG (>17),97,0.657,0.0,0.0,1.0
+CHOLDX,High Cholesterol,Diagnosed Chronic Conditions,Binary Indicator (0/1),HIGH CHOLESTEROL DIAGNOSIS (>17),104,0.704,0.0,0.0,1.0
+DIABDX_M18,Diabetes,Diagnosed Chronic Conditions,Binary Indicator (0/1),DIABETES DIAGNOSIS,12,0.081,0.0,0.0,1.0
+CHDDX,Coronary Heart Disease,Diagnosed Chronic Conditions,Binary Indicator (0/1),CORONARY HRT DISEASE DIAG (>17),90,0.609,0.0,0.0,1.0
+ANGIDX,Angina,Diagnosed Chronic Conditions,Binary Indicator (0/1),ANGINA DIAGNOSIS (>17),90,0.609,0.0,0.0,1.0
+MIDX,History of Heart Attack (MI),Diagnosed Chronic Conditions,Binary Indicator (0/1),HEART ATTACK (MI) DIAG (>17),85,0.576,0.0,0.0,1.0
+OHRTDX,Other Heart Disease,Diagnosed Chronic Conditions,Binary Indicator (0/1),OTHER HEART DISEASE DIAG (>17),86,0.582,0.0,0.0,1.0
+STRKDX,Stroke,Diagnosed Chronic Conditions,Binary Indicator (0/1),STROKE DIAGNOSIS (>17),87,0.589,0.0,0.0,1.0
+EMPHDX,Emphysema,Diagnosed Chronic Conditions,Binary Indicator (0/1),EMPHYSEMA DIAGNOSIS (>17),86,0.582,0.0,0.0,1.0
+CHBRON31,Chronic Bronchitis,Diagnosed Chronic Conditions,Binary Indicator (0/1),CHRONC BRONCHITS LAST 12 MTHS (>17)-R3/1,243,1.645,0.0,0.0,1.0
+CANCERDX,Cancer Diagnosis,Diagnosed Chronic Conditions,Binary Indicator (0/1),CANCER DIAGNOSIS (>17),90,0.609,0.0,0.0,1.0
+ARTHDX,Arthritis,Diagnosed Chronic Conditions,Binary Indicator (0/1),ARTHRITIS DIAGNOSIS (>17),90,0.609,0.0,0.0,1.0
+ASTHDX,Asthma,Diagnosed Chronic Conditions,Binary Indicator (0/1),ASTHMA DIAGNOSIS,13,0.088,0.0,0.0,1.0

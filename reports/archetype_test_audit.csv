@@ -1,0 +1,5 @@
+Archetype,n_test,Zero-Spend (%),Actual Median ($),Pred Typical Med ($),Actual Mean ($),Pred Expected Mean ($),Log-Model MAE ($)
+Archetype 1: Low-Risk Young / Uninsured,203,50.7,0.0,18.3,919.8,1528.7,880.7
+Archetype 2: Moderate Working-Age,1569,16.0,1324.0,724.9,5351.4,5629.7,4751.2
+Archetype 3: Multimorbid Senior / Complex,869,2.5,5338.0,4912.2,13002.6,12695.6,10134.6
+Archetype 4: High-Limitation / Frail High-Need,313,0.6,13508.0,12402.3,27360.0,27416.5,20758.7

@@ -1,0 +1,5 @@
+Feature Set,Model,CV R2 (Log),CV RMSE (Log),CV MAE (Log)
+Raw 45 Features Only,"Ridge (alpha=50, Log1p)",0.3822,2.4762,1.8349
+Raw 45 Features Only,LightGBM (Log1p),0.4096,2.4207,1.7691
+With Engineered (+14),"Ridge (alpha=50, Log1p)",0.3946,2.4511,1.8126
+With Engineered (+14),LightGBM (Log1p),0.4201,2.399,1.7569

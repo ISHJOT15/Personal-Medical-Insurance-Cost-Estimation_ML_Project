@@ -1,0 +1,7 @@
+Selection Strategy,Model,CV R2 (Log),CV RMSE (Log),CV MAE (Log)
+All 79 Encoded Features,"Ridge (alpha=25, Log1p)",0.3946,2.4511,1.813
+All 79 Encoded Features,LightGBM (Log1p),0.4201,2.399,1.7569
+Lasso L1 SelectFromModel (alpha=0.002),"Ridge (alpha=25, Log1p)",0.3944,2.4515,1.8132
+Lasso L1 SelectFromModel (alpha=0.002),LightGBM (Log1p),0.4205,2.3982,1.7543
+Mutual Information Top-40,"Ridge (alpha=25, Log1p)",0.3685,2.5034,1.8504
+Mutual Information Top-40,LightGBM (Log1p),0.3882,2.464,1.8075

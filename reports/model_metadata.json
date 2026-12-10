@@ -1,0 +1,360 @@
+{
+  "n_train": 11814,
+  "n_test": 2954,
+  "n_raw_features": 45,
+  "n_encoded_features": 79,
+  "n_models": 15,
+  "best_log_model": "CatBoost Regressor (Log1p)",
+  "best_raw_model": "Ridge Regression (Raw $)",
+  "true_test_mean": 9629.6,
+  "lasso_nonzero_features": 71,
+  "decile_log_cutoffs": [
+    0.0,
+    4.2216,
+    5.4737,
+    6.3129,
+    6.9302,
+    7.4153,
+    7.9125,
+    8.3257,
+    8.7408,
+    9.2148,
+    10.5482
+  ],
+  "reference_quantiles_train": {
+    "p10": 0.0,
+    "p25": 443.0,
+    "p50": 2547.0,
+    "p75": 8915.75,
+    "p90": 24571.3,
+    "p95": 42946.05
+  },
+  "reference_profile": {
+    "AGE23X": 53.0,
+    "FAMSZEYR": 2.0,
+    "FAMINC23": 71346.5,
+    "POVLEV23": 332.17499999999995,
+    "RTHLTH31": 2.0,
+    "MNHLTH31": 2.0,
+    "SEX": 2.0,
+    "RACETHX": 2.0,
+    "REGION23": 3.0,
+    "MARRY23X": 1.0,
+    "HIDEG": 3.0,
+    "POVCAT23": 5.0,
+    "EMPST31": 1.0,
+    "INSCOV23": 1.0,
+    "OFTSMK53": 3.0,
+    "PRVEV23": 1.0,
+    "MCREV23": 0.0,
+    "MCDEV23": 0.0,
+    "UNINS23": 0.0,
+    "PHYEXE53": 1.0,
+    "WLKLIM31": 0.0,
+    "ADLHLP31": 0.0,
+    "IADLHP31": 0.0,
+    "ACTLIM31": 0.0,
+    "COGLIM31": 0.0,
+    "ANYLMI23": 0.0,
+    "DFHEAR42": 0.0,
+    "DFSEE42": 0.0,
+    "DFCOG42": 0.0,
+    "DFWLKC42": 0.0,
+    "DFDRSB42": 0.0,
+    "DFERND42": 0.0,
+    "HIBPDX": 0.0,
+    "CHOLDX": 0.0,
+    "DIABDX_M18": 0.0,
+    "CHDDX": 0.0,
+    "ANGIDX": 0.0,
+    "MIDX": 0.0,
+    "OHRTDX": 0.0,
+    "STRKDX": 0.0,
+    "EMPHDX": 0.0,
+    "CHBRON31": 0.0,
+    "CANCERDX": 0.0,
+    "ARTHDX": 0.0,
+    "ASTHDX": 0.0
+  },
+  "unsupervised_summary": {
+    "n_features_encoded": 79,
+    "pca_n_comp_80_pct": 23,
+    "pca_n_comp_90_pct": 33,
+    "pca_pc1_var_pct": 23.97,
+    "pca_pc2_var_pct": 8.42,
+    "pca_top10_cum_var": 59.49,
+    "svd_top10_cum_var": 57.63,
+    "pc1_top_loadings": {
+      "age_x_chronic": 0.249,
+      "chronic_count": 0.245,
+      "chronic_x_limitation": 0.225,
+      "cardio_count": 0.222,
+      "limitation_count": 0.217,
+      "age_x_rthlth": 0.216
+    },
+    "pc2_top_loadings": {
+      "limitation_count": 0.242,
+      "AGE23X": 0.211,
+      "POVLEV23": 0.208,
+      "age_sq": 0.206,
+      "ACTLIM31": 0.206,
+      "DFERND42": 0.201
+    },
+    "kmeans_scan": [
+      {
+        "k": 2,
+        "inertia": 269472.8688122778,
+        "silhouette": 0.3421
+      },
+      {
+        "k": 3,
+        "inertia": 227923.4955203393,
+        "silhouette": 0.2664
+      },
+      {
+        "k": 4,
+        "inertia": 204588.35059699038,
+        "silhouette": 0.2778
+      },
+      {
+        "k": 5,
+        "inertia": 190932.0230366534,
+        "silhouette": 0.2201
+      },
+      {
+        "k": 6,
+        "inertia": 174588.2241944676,
+        "silhouette": 0.2237
+      },
+      {
+        "k": 7,
+        "inertia": 162160.72683150426,
+        "silhouette": 0.2257
+      },
+      {
+        "k": 8,
+        "inertia": 152701.94089462416,
+        "silhouette": 0.2118
+      }
+    ],
+    "gmm_scan": [
+      {
+        "k": 2,
+        "bic": 325160.48312002455,
+        "aic": 324194.09080825397,
+        "silhouette": 0.2465
+      },
+      {
+        "k": 3,
+        "bic": 296771.6715420232,
+        "aic": 295318.39455409336,
+        "silhouette": 0.14
+      },
+      {
+        "k": 4,
+        "bic": 272362.7143721826,
+        "aic": 270422.55270809354,
+        "silhouette": 0.1077
+      },
+      {
+        "k": 5,
+        "bic": 237369.92854222454,
+        "aic": 234942.88220197623,
+        "silhouette": 0.1104
+      },
+      {
+        "k": 6,
+        "bic": 233934.69965379694,
+        "aic": 231020.7686373894,
+        "silhouette": 0.0968
+      },
+      {
+        "k": 7,
+        "bic": 229419.04467062018,
+        "aic": 226018.2289780534,
+        "silhouette": 0.1104
+      },
+      {
+        "k": 8,
+        "bic": 205832.9092392219,
+        "aic": 201945.20887049587,
+        "silhouette": 0.1111
+      }
+    ],
+    "selected_k": 4,
+    "cluster_name_map": {
+      "3": "Archetype 1: Low-Risk Young / Uninsured",
+      "1": "Archetype 2: Moderate Working-Age",
+      "2": "Archetype 3: Multimorbid Senior / Complex",
+      "0": "Archetype 4: High-Limitation / Frail High-Need"
+    },
+    "gmm_name_map": {
+      "3": "GMM Tier 1: Low-Risk (Mean $3,173)",
+      "1": "GMM Tier 2: Moderate Midlife (Mean $8,913)",
+      "2": "GMM Tier 3: Multimorbid Complex (Mean $16,092)",
+      "0": "GMM Tier 4: Severe High-Need (Mean $23,121)"
+    },
+    "cluster_profiles": [
+      {
+        "Cluster": 3,
+        "n": 865,
+        "mean_age": 40.69,
+        "mean_chronic": 0.57,
+        "mean_limitations": 0.19,
+        "pct_private": 0.0,
+        "pct_medicare": 0.0,
+        "pct_uninsured": 100.0,
+        "mean_rthlth": 2.33,
+        "median_cost": 0.0,
+        "mean_cost": 1190.54,
+        "zero_spend_pct": 52.25,
+        "Archetype": "Archetype 1: Low-Risk Young / Uninsured"
+      },
+      {
+        "Cluster": 1,
+        "n": 6111,
+        "mean_age": 41.08,
+        "mean_chronic": 0.6,
+        "mean_limitations": 0.22,
+        "pct_private": 79.19,
+        "pct_medicare": 4.79,
+        "pct_uninsured": 0.0,
+        "mean_rthlth": 2.17,
+        "median_cost": 1341.0,
+        "mean_cost": 5416.42,
+        "zero_spend_pct": 15.87,
+        "Archetype": "Archetype 2: Moderate Working-Age"
+      },
+      {
+        "Cluster": 2,
+        "n": 3530,
+        "mean_age": 68.58,
+        "mean_chronic": 3.11,
+        "mean_limitations": 0.81,
+        "pct_private": 48.9,
+        "pct_medicare": 74.79,
+        "pct_uninsured": 0.06,
+        "mean_rthlth": 2.54,
+        "median_cost": 5334.5,
+        "mean_cost": 13329.48,
+        "zero_spend_pct": 2.24,
+        "Archetype": "Archetype 3: Multimorbid Senior / Complex"
+      },
+      {
+        "Cluster": 0,
+        "n": 1308,
+        "mean_age": 67.44,
+        "mean_chronic": 4.42,
+        "mean_limitations": 5.62,
+        "pct_private": 25.08,
+        "pct_medicare": 76.76,
+        "pct_uninsured": 0.69,
+        "mean_rthlth": 3.66,
+        "median_cost": 13706.5,
+        "mean_cost": 26423.69,
+        "zero_spend_pct": 0.99,
+        "Archetype": "Archetype 4: High-Limitation / Frail High-Need"
+      }
+    ],
+    "cluster_supervised_ablation": [
+      {
+        "Feature Augmentation": "Baseline Engineered Features",
+        "Model": "Ridge (alpha=50, Log1p)",
+        "CV R2 (Log)": 0.3946,
+        "CV RMSE (Log)": 2.4511
+      },
+      {
+        "Feature Augmentation": "Baseline Engineered Features",
+        "Model": "LightGBM (Log1p)",
+        "CV R2 (Log)": 0.4201,
+        "CV RMSE (Log)": 2.399
+      },
+      {
+        "Feature Augmentation": "+ Top-5 PCA & 4 GMM Risk Posteriors",
+        "Model": "Ridge (alpha=50, Log1p)",
+        "CV R2 (Log)": 0.3946,
+        "CV RMSE (Log)": 2.4511
+      },
+      {
+        "Feature Augmentation": "+ Top-5 PCA & 4 GMM Risk Posteriors",
+        "Model": "LightGBM (Log1p)",
+        "CV R2 (Log)": 0.4162,
+        "CV RMSE (Log)": 2.407
+      }
+    ]
+  },
+  "feature_ablation": [
+    {
+      "Feature Set": "Raw 45 Features Only",
+      "Model": "Ridge (alpha=50, Log1p)",
+      "CV R2 (Log)": 0.3822,
+      "CV RMSE (Log)": 2.4762,
+      "CV MAE (Log)": 1.8349
+    },
+    {
+      "Feature Set": "Raw 45 Features Only",
+      "Model": "LightGBM (Log1p)",
+      "CV R2 (Log)": 0.4096,
+      "CV RMSE (Log)": 2.4207,
+      "CV MAE (Log)": 1.7691
+    },
+    {
+      "Feature Set": "With Engineered (+14)",
+      "Model": "Ridge (alpha=50, Log1p)",
+      "CV R2 (Log)": 0.3946,
+      "CV RMSE (Log)": 2.4511,
+      "CV MAE (Log)": 1.8126
+    },
+    {
+      "Feature Set": "With Engineered (+14)",
+      "Model": "LightGBM (Log1p)",
+      "CV R2 (Log)": 0.4201,
+      "CV RMSE (Log)": 2.399,
+      "CV MAE (Log)": 1.7569
+    }
+  ],
+  "feature_selection_ablation": [
+    {
+      "Selection Strategy": "All 79 Encoded Features",
+      "Model": "Ridge (alpha=25, Log1p)",
+      "CV R2 (Log)": 0.3946,
+      "CV RMSE (Log)": 2.4511,
+      "CV MAE (Log)": 1.813
+    },
+    {
+      "Selection Strategy": "All 79 Encoded Features",
+      "Model": "LightGBM (Log1p)",
+      "CV R2 (Log)": 0.4201,
+      "CV RMSE (Log)": 2.399,
+      "CV MAE (Log)": 1.7569
+    },
+    {
+      "Selection Strategy": "Lasso L1 SelectFromModel (alpha=0.002)",
+      "Model": "Ridge (alpha=25, Log1p)",
+      "CV R2 (Log)": 0.3944,
+      "CV RMSE (Log)": 2.4515,
+      "CV MAE (Log)": 1.8132
+    },
+    {
+      "Selection Strategy": "Lasso L1 SelectFromModel (alpha=0.002)",
+      "Model": "LightGBM (Log1p)",
+      "CV R2 (Log)": 0.4205,
+      "CV RMSE (Log)": 2.3982,
+      "CV MAE (Log)": 1.7543
+    },
+    {
+      "Selection Strategy": "Mutual Information Top-40",
+      "Model": "Ridge (alpha=25, Log1p)",
+      "CV R2 (Log)": 0.3685,
+      "CV RMSE (Log)": 2.5034,
+      "CV MAE (Log)": 1.8504
+    },
+    {
+      "Selection Strategy": "Mutual Information Top-40",
+      "Model": "LightGBM (Log1p)",
+      "CV R2 (Log)": 0.3882,
+      "CV RMSE (Log)": 2.464,
+      "CV MAE (Log)": 1.8075
+    }
+  ]
+}

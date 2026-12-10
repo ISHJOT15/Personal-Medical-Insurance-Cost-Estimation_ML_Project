@@ -1,0 +1,68 @@
+{
+  "n_adults": 14768,
+  "tail_concentration_pct": {
+    "Bottom 50%": 3.63,
+    "50th\u201390th Pct": 35.56,
+    "Top 10% (90\u201399th)": 42.86,
+    "Top 1% Outliers": 17.94
+  },
+  "chronic_count_distribution": {
+    "0": 5084,
+    "1": 3041,
+    "2": 2299,
+    "3": 1706,
+    "4": 1211,
+    "5": 716,
+    "6": 711
+  },
+  "zero_spend_by_chronic_tier": {
+    "0 Conditions": 27.48,
+    "1-2 Conditions": 7.9,
+    "3+ Conditions": 1.68
+  },
+  "mean_exp_by_chronic_tier": {
+    "0 Conditions": 3569.62,
+    "1-2 Conditions": 8386.02,
+    "3+ Conditions": 18706.6
+  },
+  "median_exp_by_chronic_tier": {
+    "0 Conditions": 590.0,
+    "1-2 Conditions": 2559.5,
+    "3+ Conditions": 8284.5
+  },
+  "coverage_summary": {
+    "Any Private Insurance": {
+      "count": 8900,
+      "zero_pct": 9.78,
+      "median": 2610.0,
+      "mean": 9500.38
+    },
+    "Public Insurance Only": {
+      "count": 4787,
+      "zero_pct": 9.73,
+      "median": 3776.0,
+      "mean": 12181.08
+    },
+    "Uninsured": {
+      "count": 1081,
+      "zero_pct": 51.43,
+      "median": 0.0,
+      "mean": 1227.13
+    }
+  },
+  "top_spearman_correlations_with_totexp": {
+    "chronic_count": 0.5074,
+    "AGE23X": 0.3964,
+    "limitation_count": 0.3899,
+    "ARTHDX": 0.3669,
+    "MCREV23": 0.3573,
+    "CHOLDX": 0.3194,
+    "HIBPDX": 0.3145,
+    "UNINS23": -0.2981,
+    "DIABDX_M18": 0.2532,
+    "RTHLTH31": 0.2441,
+    "MNHLTH31": 0.1339,
+    "POVLEV23": 0.1092,
+    "PHYEXE53": -0.0404
+  }
+}
